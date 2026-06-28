@@ -1,6 +1,6 @@
-# ChessVault Analytics
+# Grandmasters Eye
 
-ChessVault Analytics is a local-first chess analysis web app for importing games from Chess.com, Lichess, or PGN, then reviewing positions, dashboard stats, and training puzzles in the browser.
+Grandmasters Eye is a local-first chess analysis web app for importing games from Chess.com, Lichess, or PGN, then reviewing positions, dashboard stats, and training puzzles in the browser.
 
 ## Tech Stack
 
